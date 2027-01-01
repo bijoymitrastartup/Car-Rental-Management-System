@@ -29,7 +29,7 @@ Course Code : CSE 282.4
     <tr>
         <td>04</td>
         <td>Puspita Chanda Jhum</td>
-        <td>2024200000523</td>
+        <td>2024200000059</td>
     </tr>
     <tr>
         <td>05</td>
