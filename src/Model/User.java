@@ -1,6 +1,7 @@
 package Model;
 
 public abstract class User {
+
     private int id;
     private String firstname;
     private String lastname;
@@ -9,48 +10,62 @@ public abstract class User {
     private String password;
     private String confirmPassword;
 
-    public User(){}
+    public User() {
+    }
 
-    public int getId(){
+    public int getId() {
         return id;
     }
-    public void setId(int id){
+
+    public void setId(int id) {
         this.id = id;
     }
-    public String getFirstname(){
+
+    public String getFirstname() {
         return firstname;
     }
-    public void setFirstname(String firstname){
+
+    public void setFirstname(String firstname) {
         this.firstname = firstname;
     }
-    public String getLastname(){
+
+    public String getLastname() {
         return lastname;
     }
-    public void setLastname(String lastname){
+
+    public void setLastname(String lastname) {
         this.lastname = lastname;
     }
-    public String getEmail(){
+
+    public String getEmail() {
         return email;
     }
-    public void setEmail(String email){
+
+    public void setEmail(String email) {
         this.email = email;
     }
-    public String getPhoneNumber(){
+
+    public String getPhoneNumber() {
         return phoneNumber;
     }
-    public void setPhoneNumber(String phoneNumber){
+
+    public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
     }
-    public String getPassword(){
+
+    public String getPassword() {
         return password;
     }
-    public void setPassword(String password){
+
+    public void setPassword(String password) {
         this.password = password;
     }
-    public String getConfirmPassword(){
+
+    public String getConfirmPassword() {
         return confirmPassword;
     }
-    public void setConfirmPassword(String confirmPassword){
+
+    public void setConfirmPassword(String confirmPassword) {
         this.confirmPassword = confirmPassword;
     }
 

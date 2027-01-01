@@ -1,56 +1,25 @@
 package Model;
 
-    public class Car {
-        private int id;
-        private String brand;
-        private String model;
-        private String color;
-        private int year;
-        private double price;
-        private boolean available;
+public class Car extends Vehicle {
 
-        public Car(){}
-
-        public int getId() {
-            return id;
-        }
-        public void setId(int id) {
-            this.id = id;
-        }
-        public String getBrand() {
-            return brand;
-        }
-        public void setBrand(String brand) {
-            this.brand = brand;
-        }
-        public String getModel() {
-            return model;
-        }
-        public void setModel(String model) {
-            this.model = model;
-        }
-        public String getColor() {
-            return color;
-        }
-        public void setColor(String color) {
-            this.color = color;
-        }
-        public int getYear() {
-            return year;
-        }
-        public void setYear(int year) {
-            this.year = year;
-        }
-        public double getPrice() {
-            return price;
-        }
-        public void setPrice(double price) {
-            this.price = price;
-        }
-        public boolean isAvailable() {
-            return available;
-        }
-        public void setAvailable(boolean available) {
-            this.available = available;
-        }
+    public Car() {
+        super();
     }
+
+    @Override
+    public double calculateRent(int hours) {
+        return getPrice() * hours;
+    }
+
+    @Override
+    public void displayInfo() {
+
+        System.out.println("Car ID: " + getId());
+        System.out.println("Brand: " + getBrand());
+        System.out.println("Model: " + getModel());
+        System.out.println("Color: " + getColor());
+        System.out.println("Year: " + getYear());
+        System.out.println("Price Per Hour: " + getPrice());
+        System.out.println("Status: " + getStatus());
+    }
+}
