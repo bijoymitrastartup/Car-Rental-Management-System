@@ -7,6 +7,7 @@ import Model.Payment;
 import Model.Rental;
 import Model.User;
 import Model.VehicleStatus;
+import data.DataStore;
 
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
@@ -132,24 +133,20 @@ public class LoginFrame extends JFrame implements ActionListener {
     // Run this file to see the GUI with sample records, before the other packages are ready.
     // The real program will start from the Main class.
     public static void main(String[] args) {
-        ArrayList<Customer> customers = new ArrayList<>();
-        ArrayList<Car> cars = new ArrayList<>();
-        ArrayList<Rental> rentals = new ArrayList<>();
-        ArrayList<Payment> payments = new ArrayList<>();
+        DataStore store = new DataStore();
 
         String[][] people = {
                 {"Rahim", "Uddin", "rahim@example.com", "01711111101", "rahim1"},
                 {"Tania", "Akter", "tania@example.com", "01811111102", "tania1"}};
         for (String[] p : people) {
             Customer customer = new Customer();
-            customer.setId(customers.size() + 1);
             customer.setFirstname(p[0]);
             customer.setLastname(p[1]);
             customer.setEmail(p[2]);
             customer.setPhoneNumber(p[3]);
             customer.setPassword(p[4]);
             customer.setConfirmPassword(p[4]);
-            customers.add(customer);
+            store.addCustomer(customer);
         }
 
         String[][] models = {
@@ -159,34 +156,33 @@ public class LoginFrame extends JFrame implements ActionListener {
                 {"Toyota", "Hiace", "White", "2017", "500"}};
         for (String[] m : models) {
             Car car = new Car();
-            car.setId(cars.size() + 1);
             car.setBrand(m[0]);
             car.setModel(m[1]);
             car.setColor(m[2]);
             car.setYear(Integer.parseInt(m[3]));
             car.setPrice(Double.parseDouble(m[4]));
-            cars.add(car);
+            store.addCar(car);
         }
-        cars.get(3).setStatus(VehicleStatus.Maintenance);
+        store.findCar(4).setStatus(VehicleStatus.Maintenance);
 
+        Car rentedCar = store.findCar(2);
         Rental rental = new Rental();
-        rental.setId(1);
-        rental.setCustomer(customers.get(0));
-        rental.setCar(cars.get(1));
+        rental.setCustomer(store.findCustomer(1));
+        rental.setCar(rentedCar);
         rental.setDateTime(LocalDateTime.now().minusHours(3));
         rental.setHours(10);
-        rental.setTotalAmount(cars.get(1).calculateRent(10));
-        cars.get(1).setStatus(VehicleStatus.Rented);
-        rentals.add(rental);
+        rental.setTotalAmount(rentedCar.calculateRent(10));
+        rentedCar.setStatus(VehicleStatus.Rented);
+        store.addRental(rental);
 
         Payment payment = new Payment();
-        payment.setId(1);
         payment.setRental(rental);
         payment.setAmount(1000);
         payment.setPaymentMethod("Cash");
         payment.setPaymentStatus("PAID");
-        payments.add(payment);
+        store.addPayment(payment);
 
-        new LoginFrame(customers, cars, rentals, payments).setVisible(true);
+        new LoginFrame(store.getCustomers(), store.getCars(), store.getRentals(),
+                store.getPayments()).setVisible(true);
     }
 }
