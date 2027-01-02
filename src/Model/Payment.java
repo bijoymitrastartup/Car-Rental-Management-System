@@ -1,7 +1,5 @@
 package Model;
 
-import Model.Rental;
-
 import java.time.LocalDateTime;
 
 public class Payment {

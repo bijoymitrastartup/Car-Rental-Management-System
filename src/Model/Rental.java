@@ -1,8 +1,5 @@
 package Model;
 
-import Model.Car;
-import Model.Customer;
-
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 

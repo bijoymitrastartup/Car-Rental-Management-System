@@ -1,8 +1,9 @@
-# Car-Rental-Management-System
+# Car Rental Management System
 
 Java-based Car Rental Management System
 
-Course Code : CSE 282.4
+Course Code: CSE 282.4
+
 ## Team Members
 
 <table>
@@ -18,7 +19,7 @@ Course Code : CSE 282.4
     </tr>
     <tr>
         <td>02</td>
-        <td>Emon Sarkar</td>
+        <td>Emon Sarker</td>
         <td>2023100000613</td>
     </tr>
     <tr>
@@ -38,15 +39,17 @@ Course Code : CSE 282.4
     </tr>
 </table>
 
-### project Overview : 
-The Car-Rental-Management-System is a Java Swing based application design to manage customers,Vehicles,Rental booking,Returns and Payments efficiently.It uses file handiling for data storage and follows Object-Oriented Programming(OOP) principles.
+### Project Overview
 
-The Car Rental Management System helps a car rental business manage its daily rental activies through a desktop application. In simple words : This System makes it easier to manage customers,cars,booking,returns and payments in one applications.
+The Car Rental Management System is a Java Swing application designed to manage customers, vehicles, rental bookings, returns and payments efficiently. It uses file handling for data storage and follows Object-Oriented Programming (OOP) principles.
 
-### How OOP work here : 
-In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organize the code into classes and objects . It makes the system easier to develop,manage and maintain.
+It helps a car rental business manage its daily rental activities through a desktop application. In simple words, this system makes it easier to manage customers, cars, bookings, returns and payments in one application.
 
-### The four main OOP principles work here :
+### How OOP Works Here
+
+In our Car Rental Management System, Object-Oriented Programming (OOP) helps organize the code into classes and objects. It makes the system easier to develop, manage and maintain.
+
+### The Four Main OOP Principles
 
 <table>
     <tr>
@@ -71,16 +74,17 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Methodology :
-1. Requirements Analysis : At first we identify the main requirements and features of the system .
-2. System Design : Then organize the application into classes and packages .
-3. GUI Development : Create the graphical interface using Java Swing .
-4. Implementation : Develop customer,rental,vehicle and payment features . 
-5. OOP Implementation : Apply Encapsulation , Inheritance , Abstraction and Polymorphism .
-6. File Handling : Store and Retrive application data using files.
-7. Testing : Test the application to ensure its features work correctly .
+### Methodology
 
-### Package Descriptions :
+1. Requirements Analysis: First, we identify the main requirements and features of the system.
+2. System Design: Then we organize the application into classes and packages.
+3. GUI Development: We create the graphical interface using Java Swing.
+4. Implementation: We develop the customer, vehicle, rental and payment features.
+5. OOP Implementation: We apply Encapsulation, Inheritance, Abstraction and Polymorphism.
+6. File Handling: We store and retrieve application data using files.
+7. Testing: We test the application to ensure its features work correctly.
+
+### Package Descriptions
 
 <table>
     <tr>
@@ -92,7 +96,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
         <td>Contains the main class to start the application.</td>
     </tr>
     <tr>
-        <td>model</td>
+        <td>Model</td>
         <td>Contains the main classes, interfaces, and enum representing system entities.</td>
     </tr>
     <tr>
@@ -121,7 +125,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Model Classes : 
+### Model Classes
 
 <table>
     <tr>
@@ -166,7 +170,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### GUI Package :
+### GUI Package
 
 <table>
     <tr>
@@ -199,7 +203,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Service Package :
+### Service Package
 
 <table>
     <tr>
@@ -228,7 +232,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Data Package :
+### Data Package
 
 <table>
     <tr>
@@ -241,7 +245,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### File Package :
+### File Package
 
 <table>
     <tr>
@@ -258,7 +262,7 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Exception Package : 
+### Exception Package
 
 <table>
     <tr>
@@ -275,11 +279,11 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
     <tr>
         <td>RentalNotFoundException</td>
-        <td>Handles rental record not found errors.</td>
+        <td>Handles errors when a rental record is not found.</td>
     </tr>
 </table>
 
-### Util Package : 
+### Util Package
 
 <table>
     <tr>
@@ -296,5 +300,6 @@ In my Car-Rental-Management-System Object-Oriented Programming(OOP) helps organi
     </tr>
 </table>
 
-### Conclusion : 
-The Car-Rental-Management-system Provides a simple and efficient way to manage car rental activities . Its helps organize customer information, vehicle, records, rental booking, returns and payments . Through Java Swing, file handling and Object-Oriented Programming concepts, this project demonstrates the practical development of a desktop-based management system.
+### Conclusion
+
+The Car Rental Management System provides a simple and efficient way to manage car rental activities. It helps organize customer information, vehicle records, rental bookings, returns and payments. Through Java Swing, file handling and Object-Oriented Programming concepts, this project demonstrates the practical development of a desktop-based management system.
